@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bold-assigment</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="social-icons">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <div class="logo">SA</div>
+            <div class="header-icons">
+                <a href="#" aria-label="Wishlist"><i class="far fa-heart"></i></a>
+                <a href="#" aria-label="Shopping Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">1</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navigation">
+        <div class="nav-content">
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <button class="hero-nav prev" onclick="changeHeroImage(-1)" aria-label="Previous image">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="hero-content">
+            <h1>Get up to 30% Off New Arrivals</h1>
+            <p>Discover the latest fashion trends and exclusive deals</p>
+            <a href="#" class="hero-btn">Shop Now</a>
+        </div>
+        <button class="hero-nav next" onclick="changeHeroImage(1)" aria-label="Next image">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="features-container">
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <div class="feature-content">
+                    <h3>Shipping Worldwide</h3>
+                    <p>Free shipping on orders over $100</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-undo"></i>
+                </div>
+                <div class="feature-content">
+                    <h3>14 Days Return</h3>
+                    <p>Easy returns within 14 days</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="feature-content">
+                    <h3>Secure Payment</h3>
+                    <p>100% secure payment guaranteed</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <div class="feature-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <div class="feature-content">
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated customer support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="trending">
+        <div class="trending-container">
+            <div class="section-header">
+                <h2>Trending Products</h2>
+                <p>Follow the most popular trends and get exclusive items from Foesta's shop</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=300&h=300&fit=crop" alt="Green Tank Top">
+                        <div class="cart-icon" onclick="addToCart('Green Tank Top')">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Silky Triangle Net Scarf</h3>
+                        <div class="price">$45.00</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=300&h=300&fit=crop" alt="Pink Top">
+                        <div class="cart-icon" onclick="addToCart('Pink Top')">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ultimate Crop-Shoulder Tee</h3>
+                        <div class="price">$32.00</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=300&h=300&fit=crop" alt="Beige Sweater">
+                        <div class="cart-icon" onclick="addToCart('Beige Sweater')">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ribbed Short Sleeve Sweater</h3>
+                        <div class="price">
+                            <span class="price-old">$75.00</span>
+                            $58.00
+                        </div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=300&h=300&fit=crop" alt="Purple Cardigan">
+                        <div class="cart-icon" onclick="addToCart('Purple Cardigan')">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Striped Ribbed Cardigan</h3>
+                        <div class="price">$69.00</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1521577352947-9bb58764b69a?w=300&h=300&fit=crop" alt="Green T-Shirt">
+                        <div class="cart-icon" onclick="addToCart('Green T-Shirt')">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Oversized T-shirt Uni-Green</h3>
+                        <div class="price">$38.00</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1583743814966-8936f37f804?w=300&h=300&fit=crop" alt="Beige Jacket">
+                        <div class="cart-icon" onclick="addToCart('Beige Jacket')">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Jacket With—Lush In Stone</h3>
+                        <div class="price">$125.00</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=300&h=300&fit=crop" alt="Gold Earrings">
+                        <div class="cart-icon" onclick="addToCart('Gold Earrings')">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Butterfly Chain Hoop Earrings</h3>
+                        <div class="price">$78.00</div>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1588117305388-c2631a279f82?w=300&h=300&fit=crop" alt="Blue Dress">
+                        <div class="cart-icon" onclick="addToCart('Blue Dress')">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Denim Jacket Full Bleached</h3>
+                        <div class="price">
+                            <span class="price-old">$95.00</span>
+                            $68.00
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Section -->
+    <section class="promo">
+        <div class="promo-container">
+            <div class="promo-card">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400&h=250&fit=crop" alt="Summer Collection">
+                <div class="promo-overlay">
+                    <h3>Summer Collection</h3>
+                    <p>Starting at $29</p>
+                    <a href="#" class="promo-link">
+                        Shop Now
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="promo-card">
+                <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=400&h=250&fit=crop" alt="What's New">
+                <div class="promo-overlay">
+                    <h3>What's New?</h3>
+                    <p>Get the glow</p>
+                    <a href="#" class="promo-link">
+                        Discover Now
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="promo-card">
+                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=400&h=250&fit=crop" alt="Buy 1 Get 1">
+                <div class="promo-overlay">
+                    <h3>Buy 1 Get 1</h3>
+                    <p>Starting at $7.99</p>
+                    <a href="#" class="promo-link">
+                        Discover Now
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-container">
+            <h2>Newsletter</h2>
+            <p>Subscribe to our newsletter and get 20% off your first purchase</p>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" class="newsletter-input" placeholder="Enter Your Email" required>
+                <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo">SA</div>
+                    <p>The customer is at the heart of our unique business model, which includes design.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>SHOPPING</h4>
+                    <ul>
+                        <li><a href="#">Clothing Store</a></li>
+                        <li><a href="#">Trending Shoes</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Customer Services</h4>
+                    <ul>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Payment Methods</a></li>
+                        <li><a href="#">Delivery</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 All rights reserved with ❤️ by <strong>Ishmeet Kaur</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
